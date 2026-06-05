@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --version)",
+      "Bash(rustc --version)",
+      "Bash(cargo --version)",
+      "PowerShell(rustc *)",
+      "PowerShell(cd D:\\\\GOAL_APP\\\\goalstack; Start-Process powershell -ArgumentList '-Command', 'cd D:\\\\GOAL_APP\\\\goalstack; $env:PATH = [System.Environment]::GetEnvironmentVariable\\(''PATH'',''User''\\) + '';'' + [System.Environment]::GetEnvironmentVariable\\(''PATH'',''Machine''\\); pnpm dev' -WindowStyle Normal; Start-Sleep -Seconds 5; Write-Output \"Dev server process started\")",
+      "PowerShell(Start-Sleep -Seconds 3; Invoke-WebRequest -Uri \"http://localhost:3000\" -TimeoutSec 5 -UseBasicParsing | Select-Object StatusCode)",
+      "PowerShell(pnpm tauri:dev *)",
+      "PowerShell(netstat *)",
+      "PowerShell(Stop-Process *)",
+      "PowerShell(Get-Process *)",
+      "PowerShell(cargo *)",
+      "PowerShell(pnpm tauri *)"
+    ]
+  }
+}
